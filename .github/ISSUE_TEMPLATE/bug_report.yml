@@ -1,0 +1,18 @@
+name: Bug Report
+description: Report a parser, detection rule, or CLI bug
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description
+      description: Expected vs. actual behavior or exit code.
+    validations:
+      required: true
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Minimal Synthetic Fixture
+      description: Sanitized sample input reproducing the issue (no real secrets or live IPs).
+    validations:
+      required: true

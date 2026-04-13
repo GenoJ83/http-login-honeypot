@@ -1,0 +1,11 @@
+name: Feature / Rule Request
+description: Propose a new detection rule, telemetry format, or protocol decoy
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal & Threat Model
+      description: What defensive gap or MITRE ATT&CK technique does this address?
+    validations:
+      required: true
