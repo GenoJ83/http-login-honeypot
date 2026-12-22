@@ -77,8 +77,8 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps({"captured_count": len(evs), "events": evs}, indent=2))
         else:
             print(f"Simulated {len(evs)} localhost HTTP decoy probes:")
-            for ev in evs:
-                print(f"  [{ev['severity']}] {ev['method']} {ev['path']} -> {ev['tags']}")
+            for item in evs:
+                print(f"  [{item['severity']}] {item['method']} {item['path']} -> {item['tags']}")
         return 0
 
     srv = HttpDecoyServer(host=args.host, port=args.port, log_path=args.log)
